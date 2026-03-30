@@ -1,0 +1,21 @@
+First write a docker file with all the instructions
+
+The docker file in this project is completely basic which 
+specifies a web server to host the website and copying the 
+src code file from local to a folder inside the image
+__________________________________________________________
+Now build an image inside the project using cmd
+docker build .
+This creates an image with a random ID
+__________________________________________________________
+Now once the image is created, we can view it using the cmd
+docker images 
+or
+docker image ls
+__________________________________________________________
+Once the image is created, containerize it using the command
+docker run -d -p <port number> <image_id>
+
+Here -d specifies it to be a daemon process
+-p specifies it to configure the port number
+__________________________________________________________
